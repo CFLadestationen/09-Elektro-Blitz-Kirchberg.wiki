@@ -13,6 +13,7 @@
 Umbau Share & Charge Test<br>
 ![Elektro Blitz Kirchberg](https://github.com/CFLadestationen/09-Elektro-Blitz-Kirchberg/blob/master/bilder/img_20150723_103147.jpg)
 - CEE Schalter abschnappen und Relais beim Typ2 Schalterkontakt einschleifen<br>
+- Verbindung Raspberry (innen) zum Zähler (S0) und Relais schaffen
 
 # Vorsicherung
 
