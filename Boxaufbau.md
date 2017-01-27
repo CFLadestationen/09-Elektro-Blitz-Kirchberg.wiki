@@ -17,9 +17,10 @@
 - Verbindung Raspberry (innen) zum Zähler (S0) und Relais <br>
 <br>
 **Anschlussplan Datenkabel (Ladebox-Zähler-Schaltkasten)**<br>
-Relais:<br>
+_Relais:_<br>
 Orange gnd / Weiß ctrl<br>
 Braun 3V<br>
+_S0 Zähler:_<br>
 
 # Vorsicherung
 
