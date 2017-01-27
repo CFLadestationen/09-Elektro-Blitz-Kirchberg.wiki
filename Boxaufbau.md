@@ -14,7 +14,13 @@ Umbau Share & Charge Test<br>
 ![Elektro Blitz Kirchberg](https://github.com/CFLadestationen/09-Elektro-Blitz-Kirchberg/blob/master/bilder/img_20150723_103147.jpg)
 - Freischaltung in der Testphase klassisch per Schalter oder App (Raspberry schaltet Relais welches Netzteil des Ladecontrollers versorge) 
 - CEE Schalter abschnappen und Relais beim Typ2 Schalterkontakt einschleifen<br>
-- Verbindung Raspberry (innen) zum Zähler (S0) und Relais schaffen
+- Verbindung Raspberry (innen) zum Zähler (S0) und Relais schaffen<br>
+<br>
+Anschlussplan Datenkabel (Ladebox-Zähler-Schaltkasten)<br>
+<br>
+Relais:<br>
+Orange gnd / Weiß ctrl<br>
+Braun 3V<br>
 
 # Vorsicherung
 
