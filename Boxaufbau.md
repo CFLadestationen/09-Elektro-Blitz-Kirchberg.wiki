@@ -10,7 +10,7 @@
 
 ![Elektro Blitz Kirchberg](https://github.com/CFLadestationen/09-Elektro-Blitz-Kirchberg/blob/master/bilder/IMG_20170107_145205.jpg)
 
-Umbau Share & Charge Test<br>
+#Umbau Share & Charge Test
 ![Elektro Blitz Kirchberg](https://github.com/CFLadestationen/09-Elektro-Blitz-Kirchberg/blob/master/bilder/img_20150723_103147.jpg)
 - Freischaltung in der Testphase klassisch per Schalter oder App (Raspberry schaltet Relais welches Netzteil des Ladecontrollers versorge) 
 - CEE Schalter abschnappen und Relais beim Typ2 Schalterkontakt einschleifen<br>
