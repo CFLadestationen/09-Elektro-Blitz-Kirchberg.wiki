@@ -16,8 +16,7 @@ Umbau Share & Charge Test<br>
 - CEE Schalter abschnappen und Relais beim Typ2 Schalterkontakt einschleifen<br>
 - Verbindung Raspberry (innen) zum Zähler (S0) und Relais schaffen<br>
 <br>
-Anschlussplan Datenkabel (Ladebox-Zähler-Schaltkasten)<br>
-<br>
+**Anschlussplan Datenkabel (Ladebox-Zähler-Schaltkasten)**<br>
 Relais:<br>
 Orange gnd / Weiß ctrl<br>
 Braun 3V<br>
