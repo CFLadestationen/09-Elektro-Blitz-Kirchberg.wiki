@@ -18,7 +18,7 @@
 <br>
 **Anschlussplan Datenkabel (Ladebox-Zähler-Schaltkasten)**<br>
 _Relais:_<br>
-Orange gnd / Weiß ctrl<br>
+Adernpaar Orange gnd / Weiß ctrl<br>
 Braun 3V<br>
 _S0 Zähler:_<br>
 
