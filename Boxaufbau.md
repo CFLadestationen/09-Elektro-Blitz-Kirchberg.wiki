@@ -21,6 +21,7 @@ _Relais:_<br>
 Adernpaar Orange gnd / Weiß ctrl<br>
 Braun 3V<br>
 _S0 Zähler:_<br>
+Adernpaar Blau / Weiß
 
 # Vorsicherung
 
