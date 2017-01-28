@@ -23,6 +23,8 @@ Braun 3V<br>
 _S0 Zähler:_<br>
 Adernpaar Blau / Weiß
 
+![Elektro Blitz Kirchberg](https://github.com/CFLadestationen/09-Elektro-Blitz-Kirchberg/blob/master/bilder/raspberry_angeschlossen.jpg)
+
 # Vorsicherung
 
 63A 
