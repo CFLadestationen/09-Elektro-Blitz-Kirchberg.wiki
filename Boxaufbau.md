@@ -25,6 +25,9 @@ Adernpaar Blau / Weiß
 
 ![Elektro Blitz Kirchberg](https://github.com/CFLadestationen/09-Elektro-Blitz-Kirchberg/blob/master/bilder/raspberry_angeschlossen.jpg)
 
+![Elektro Blitz Kirchberg](https://github.com/CFLadestationen/09-Elektro-Blitz-Kirchberg/blob/master/schaltplan/schaltplan_sharecharge_kb.jpg
+)
+
 # Vorsicherung
 
 63A 
